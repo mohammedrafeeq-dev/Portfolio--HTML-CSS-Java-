@@ -2,7 +2,7 @@
 
 # 🚀 Mohammed Rafeeq — AI & Machine Learning Engineer Portfolio
 
-[![Live Demo](https://img.shields.io/badge/🌐_Live_Demo-mohammed--rafeeq.netlify.app-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)](https://mohammed-rafeeq.netlify.app)
+[![Live Demo](https://img.shields.io/badge/🌐_Live_Demo-mohammed--rafeeq.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://mohammed-rafeeq.vercel.app)
 [![GitHub](https://img.shields.io/badge/GitHub-mohammedrafeeq--dev-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mohammedrafeeq-dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](http://www.linkedin.com/in/mohammed-rafeeq-dev)
 
@@ -31,7 +31,7 @@ A premium, fully-responsive personal portfolio website showcasing my expertise i
 
 <div align="center">
 
-🔗 **[View Live Site →](https://mohammed-rafeeq.netlify.app)**
+🔗 **[View Live Site →](https://mohammed-rafeeq.vercel.app)**
 
 </div>
 
@@ -70,7 +70,7 @@ Portfolio/
 | **Animations** | ![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=greensock&logoColor=white) |
 | **Icons** | ![Lucide](https://img.shields.io/badge/Lucide_Icons-F56565?style=flat-square&logo=feather&logoColor=white) |
 | **Contact Form** | ![Web3Forms](https://img.shields.io/badge/Web3Forms-4F46E5?style=flat-square&logo=maildotru&logoColor=white) |
-| **Hosting** | ![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white) |
+| **Hosting** | ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) |
 
 </div>
 
